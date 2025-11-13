@@ -1,0 +1,5 @@
+{
+  "name": "AI Product Parameter Mapper",
+  "description": "An intelligent UI for mapping and normalizing supplier product parameters against a master dictionary, using AI to suggest matches for new or unrecognized attributes.",
+  "requestFramePermissions": []
+}
